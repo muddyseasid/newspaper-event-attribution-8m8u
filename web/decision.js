@@ -5,11 +5,25 @@ function renderCandidate(row) {
     const entry = element('button', null, 'issue candidate');
     entry.type = 'button';
     const slug = element('small', [row.published, row.edition, `版 ${row.page}`].join(' · '));
-    entry.append(slug, element('strong', row.title), element('span', row.archive_excerpt));
+    const badge = element('em', row.volume ? `归卷 ${row.volume}` : '留待核', 'dossier-badge');
+    badge.classList.add(row.volume ? 'is-filed' : 'is-pending');
+    entry.append(slug, badge, element('strong', row.title), element('span', row.archive_excerpt));
     return entry;
 }
 function describeCandidate(row) {
     const article = element('div', null, 'issue-note');
+    const ruling = element('p', null, 'dossier-ruling');
+    ruling.append(element('strong', row.volume ? `建议归卷：${row.volume}` : '留待人工核'));
+    ruling.append(element('span', row.reason));
+    article.append(ruling);
+    if (row.claims?.length) {
+        const claimList = element('ul', null, 'claim-list');
+        for (const claim of row.claims) {
+            claimList.append(element('li',
+                `${claim.event_id} · 起源 ${claim.root} · 链深 ${claim.depth} · 权重 ${claim.weight}`));
+        }
+        article.append(element('h4', '勘误链主张'), claimList);
+    }
     if (row.archive_excerpt) {
         const original = Array.from(row.archive_excerpt);
         const extract = element('blockquote');

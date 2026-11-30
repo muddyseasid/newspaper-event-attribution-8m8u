@@ -19,4 +19,7 @@ MODULES = {'issue_request': {'label': '版面检索意图',
                      'core': 'rank.py'},
  'archive_citations': {'label': '馆藏回读证据',
                        'purpose': '输出原文范围、目录定位、版次和补刊关联',
-                       'core': 'folio.py'}}
+                       'core': 'folio.py'},
+ 'dossier_filing': {'label': '事件归卷建议',
+                    'purpose': '按事件号与勘误链给出归卷、留待核和改卷移动建议',
+                    'core': 'dossier.py'}}

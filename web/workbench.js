@@ -10,7 +10,13 @@ const titles = {
     zone_matches: '匹配部位', recurrence_risk: '复发风险', known_followups: '已回访批数',
     delay_min: '延后（分钟）', shifted_kwh: '移动电量（千瓦时）', recovery_buffer_kw: '回补余量（千瓦）',
     event_peak_before_kw: '原事件峰值（千瓦）', event_peak_after_kw: '新事件峰值（千瓦）',
-    outlet: '阀门', crew_walk_min: '班组步行（分钟）', minutes: '处理时长', cost: '成本'
+    outlet: '阀门', crew_walk_min: '班组步行（分钟）', minutes: '处理时长', cost: '成本',
+    volume: '归卷', status: '归卷状态', reason: '归卷依据', claims: '勘误链主张',
+    direct_event_id: '原刊事件号', volumes: '卷册分组', pending: '留待核稿件', audit: '归卷审计',
+    movements: '改卷移动', late_relations: '晚到关系', voided_relations: '失效关系',
+    malformed_relations: '畸形登记', from_volume: '原卷', to_volume: '改归卷',
+    event_id: '事件号', issues: '卷内稿件', root: '起源稿件', relationship: '关系',
+    depth: '链深', weight: '链路权重', locator: '馆藏定位'
 };
 const number = new Intl.NumberFormat('zh-CN', {maximumFractionDigits: 3});
 function element(tag, value, className = '') {

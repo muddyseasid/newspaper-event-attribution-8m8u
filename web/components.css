@@ -34,3 +34,11 @@ footer { border-top:1px solid var(--press); display:flex; justify-content:space-
 .errata-chain li { border-top:1px solid var(--line); padding:9px 0; }
 .errata-chain small,.errata-chain strong { display:block; }
 .errata-chain small { color:var(--quiet); }
+.dossier-badge { justify-self:start; font-style:normal; font-size:12px; padding:2px 8px; border:1px solid var(--line); }
+.dossier-badge.is-filed { background:var(--under); color:var(--rule); border-color:var(--rule); }
+.dossier-badge.is-pending { background:var(--sheet); color:var(--quiet); border-style:dashed; }
+.dossier-ruling { display:flex; flex-wrap:wrap; gap:8px; align-items:baseline; margin:4px 0; }
+.dossier-ruling strong { font-family:var(--font-display); }
+.dossier-ruling span { color:var(--quiet); font-size:13px; }
+.claim-list { margin:4px 0 8px; padding-left:20px; color:var(--quiet); font-size:13px; }
+.issue-note h4 { margin:6px 0 2px; font-size:13px; color:var(--quiet); letter-spacing:.08em; }

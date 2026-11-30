@@ -435,5 +435,164 @@
         "archived_at": "2026-07-22T11:30+08:00"
       }
     ]
+  },
+  "filing": {
+    "name": "同地两事件缺号稿归卷与勘误失效重算",
+    "query": "渡口 防汛 堤工",
+    "request": {
+      "from_day": "1982-11-01",
+      "through": "1982-11-30",
+      "as_at": "2026-11-29T11:00+08:00",
+      "cities": [
+        "柳城"
+      ],
+      "edition": [
+        "晨刊"
+      ],
+      "event": "FERRY-8211"
+    },
+    "city_aliases": {
+      "柳埠": [
+        "柳城",
+        "南柳站"
+      ]
+    },
+    "historical_terms": {
+      "渡口": [
+        "古渡",
+        "津口"
+      ],
+      "防汛": [
+        "护堤",
+        "治水"
+      ]
+    },
+    "archive": [
+      {
+        "id": "QF1",
+        "published": "1982-11-02",
+        "edition": "晨刊",
+        "page": 1,
+        "headline": "古渡封航通告与防汛值守安排",
+        "extract": "古渡即日封航，防汛组沿堤值守，津口改由西堤周转。",
+        "kind": "original",
+        "event_id": "FERRY-8211",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "QF2",
+        "published": "1982-11-03",
+        "edition": "晨刊",
+        "page": 2,
+        "headline": "堤工石料进场与护堤进度",
+        "extract": "治水堤工第二批石料进场，护堤垒砌按汛前计划推进。",
+        "kind": "original",
+        "event_id": "EMBANK-8211",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "QC1",
+        "published": "1982-11-05",
+        "edition": "补刊",
+        "page": 1,
+        "headline": "渡口与堤工联合勘误（旧刊漏登事件号）",
+        "extract": "补刊：前两日渡口封航与堤工石料两稿的配图说明互置，今并案更正。",
+        "kind": "correction",
+        "event_id": "",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "QD1",
+        "published": "1982-11-07",
+        "edition": "晨刊",
+        "page": 3,
+        "headline": "西堤周转通道运行观察（漏号稿）",
+        "extract": "西堤临时通道运行三日，渡口客流与堤工车辆分时通行。",
+        "kind": "original",
+        "event_id": "",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "QE1",
+        "published": "1982-11-09",
+        "edition": "晨刊",
+        "page": 4,
+        "headline": "孤证漏号短讯（无链可追）",
+        "extract": "古渡船票墙报换发时间调整，留待馆员核对原簿。",
+        "kind": "original",
+        "event_id": "",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "QF3",
+        "published": "1982-11-12",
+        "edition": "晨刊",
+        "page": 1,
+        "headline": "堤工合龙报道",
+        "extract": "治水护堤工程今晨合龙，防汛石料转入备用堆场。",
+        "kind": "original",
+        "event_id": "EMBANK-8211",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "QG1",
+        "published": "1982-11-15",
+        "edition": "晨刊",
+        "page": 2,
+        "headline": "邻县航讯（区域外证据）",
+        "extract": "济河渡口航次调整，与柳埠安排无涉。",
+        "kind": "original",
+        "event_id": "FERRY-8211",
+        "city": "济河",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      }
+    ],
+    "links": [
+      {
+        "source": "QF1",
+        "target": "QC1",
+        "type": "corrects",
+        "archived_at": "2026-07-22T11:30+08:00"
+      },
+      {
+        "source": "QF2",
+        "target": "QC1",
+        "type": "corrects",
+        "archived_at": "2026-07-22T11:30+08:00"
+      },
+      {
+        "source": "QF1",
+        "target": "QD1",
+        "type": "adds",
+        "archived_at": "2026-07-22T11:30+08:00",
+        "status": "void"
+      },
+      {
+        "source": "QF2",
+        "target": "QD1",
+        "type": "adds",
+        "archived_at": "2026-08-02T09:00+08:00",
+        "effective_at": "2026-12-05T00:00+08:00"
+      },
+      {
+        "source": "QG1",
+        "target": "QD1",
+        "type": "adds",
+        "archived_at": "2026-12-10T09:00+08:00"
+      }
+    ]
   }
 }
