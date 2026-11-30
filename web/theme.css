@@ -1,0 +1,11 @@
+:root {
+ --bg:#f6f2e9; --sheet:#fffcf4; --soot:#302e29; --press:#404136; --quiet:#666356;
+ --line:#b6ad97; --accent:#284440; --rule:#9c472f; --under:#e8dfca; --arch:198px;
+ --font-display:'Songti SC','Times New Roman',serif; --font-ui:'PingFang SC','Arial',sans-serif; --unit:17px;
+ --spacer:25px; --width:2px;
+}
+body { background:var(--bg); margin:0; color:var(--soot); font:14px/1.59 var(--font-ui); font-variant-numeric:tabular-nums; }
+a { color:var(--accent); text-underline-offset:3px; }
+button,select,input { color:inherit; font:inherit; }
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible { outline:2px solid var(--rule); outline-offset:4px; }
+[hidden] { display:none!important; }

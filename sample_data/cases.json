@@ -1,0 +1,439 @@
+{
+  "normal": {
+    "name": "柳埠渡口修缮报道和补刊勘误",
+    "query": "渡口 防汛",
+    "request": {
+      "from_day": "1982-11-01",
+      "through": "1982-11-28",
+      "as_at": "2026-11-29T11:00+08:00",
+      "cities": [
+        "柳城"
+      ],
+      "edition": [
+        "晨刊"
+      ],
+      "event": "FERRY-8211"
+    },
+    "city_aliases": {
+      "柳埠": [
+        "柳城",
+        "南柳站"
+      ]
+    },
+    "historical_terms": {
+      "渡口": [
+        "古渡",
+        "津口"
+      ],
+      "防汛": [
+        "护堤",
+        "治水"
+      ]
+    },
+    "archive": [
+      {
+        "id": "LB1103-A1",
+        "published": "1982-11-03",
+        "edition": "晨刊",
+        "page": 1,
+        "headline": "古渡修通，首班轮渡五点开",
+        "extract": "民生版消息：古渡修通后，首班轮渡由东堤出发。沿江护堤路段同时恢复。",
+        "kind": "original",
+        "event_id": "FERRY-8211",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "LB1104-B3",
+        "published": "1982-11-04",
+        "edition": "晨刊",
+        "page": 3,
+        "headline": "镇防汛组开放西码头临时通道",
+        "extract": "新渡口停航期间，西堤通道作为防汛调度辅线。",
+        "kind": "original",
+        "event_id": "FERRY-8211",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "LB1106-S1",
+        "published": "1982-11-06",
+        "edition": "补刊",
+        "page": 1,
+        "headline": "更正三日晨刊轮渡发船位置",
+        "extract": "更正：古渡修通后首班轮渡由西堤出发。旧说东堤有误。",
+        "kind": "correction",
+        "event_id": "FERRY-8211",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "LB1110-E4",
+        "published": "1982-11-10",
+        "edition": "晚刊",
+        "page": 4,
+        "headline": "柳埠西堤设轮渡时刻墙报",
+        "extract": "渡口候船棚开放时间由档案馆记录。",
+        "kind": "addendum",
+        "event_id": "FERRY-8211",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "LB1112-A2",
+        "published": "1982-11-12",
+        "edition": "晨刊",
+        "page": 2,
+        "headline": "芦苇编织社访谈",
+        "extract": "芦编收购站秋季统购已开始。",
+        "kind": "original",
+        "event_id": "HANDCRAFT-1982",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "LB1103-A1",
+        "published": "1982-11-03",
+        "edition": "晨刊",
+        "page": 1,
+        "headline": "尚未入档的补充照片字段",
+        "extract": "将来的补录不得进入本次目录。",
+        "kind": "original",
+        "event_id": "FERRY-8211",
+        "city": "柳埠",
+        "revision": 2,
+        "catalogued_at": "2026-12-02T10:30+08:00"
+      },
+      {
+        "id": "JH1104-A1",
+        "published": "1982-11-04",
+        "edition": "晨刊",
+        "page": 1,
+        "headline": "济河放工形势",
+        "extract": "济河渡口发运调度另见第二页。",
+        "kind": "original",
+        "event_id": "FERRY-8211",
+        "city": "济河",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      }
+    ],
+    "links": [
+      {
+        "source": "LB1103-A1",
+        "target": "LB1106-S1",
+        "type": "corrects",
+        "archived_at": "2026-07-22T11:30+08:00"
+      },
+      {
+        "source": "LB1106-S1",
+        "target": "LB1110-E4",
+        "type": "adds",
+        "archived_at": "2026-07-22T11:30+08:00"
+      },
+      {
+        "source": "LB1104-B3",
+        "target": "LB1199-XX",
+        "type": "adds",
+        "archived_at": "2026-07-22T11:30+08:00"
+      }
+    ]
+  },
+  "edge": {
+    "name": "先看晨刊原版，暂停展开勘误图",
+    "query": "渡口 防汛",
+    "request": {
+      "from_day": "1982-11-01",
+      "through": "1982-11-28",
+      "as_at": "2026-11-29T11:00+08:00",
+      "cities": [
+        "柳城"
+      ],
+      "edition": [
+        "晨刊"
+      ],
+      "event": "FERRY-8211",
+      "include_corrections": false
+    },
+    "city_aliases": {
+      "柳埠": [
+        "柳城",
+        "南柳站"
+      ]
+    },
+    "historical_terms": {
+      "渡口": [
+        "古渡",
+        "津口"
+      ],
+      "防汛": [
+        "护堤",
+        "治水"
+      ]
+    },
+    "archive": [
+      {
+        "id": "LB1103-A1",
+        "published": "1982-11-03",
+        "edition": "晨刊",
+        "page": 1,
+        "headline": "古渡修通，首班轮渡五点开",
+        "extract": "民生版消息：古渡修通后，首班轮渡由东堤出发。沿江护堤路段同时恢复。",
+        "kind": "original",
+        "event_id": "FERRY-8211",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "LB1104-B3",
+        "published": "1982-11-04",
+        "edition": "晨刊",
+        "page": 3,
+        "headline": "镇防汛组开放西码头临时通道",
+        "extract": "新渡口停航期间，西堤通道作为防汛调度辅线。",
+        "kind": "original",
+        "event_id": "FERRY-8211",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "LB1106-S1",
+        "published": "1982-11-06",
+        "edition": "补刊",
+        "page": 1,
+        "headline": "更正三日晨刊轮渡发船位置",
+        "extract": "更正：古渡修通后首班轮渡由西堤出发。旧说东堤有误。",
+        "kind": "correction",
+        "event_id": "FERRY-8211",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "LB1110-E4",
+        "published": "1982-11-10",
+        "edition": "晚刊",
+        "page": 4,
+        "headline": "柳埠西堤设轮渡时刻墙报",
+        "extract": "渡口候船棚开放时间由档案馆记录。",
+        "kind": "addendum",
+        "event_id": "FERRY-8211",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "LB1112-A2",
+        "published": "1982-11-12",
+        "edition": "晨刊",
+        "page": 2,
+        "headline": "芦苇编织社访谈",
+        "extract": "芦编收购站秋季统购已开始。",
+        "kind": "original",
+        "event_id": "HANDCRAFT-1982",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "LB1103-A1",
+        "published": "1982-11-03",
+        "edition": "晨刊",
+        "page": 1,
+        "headline": "尚未入档的补充照片字段",
+        "extract": "将来的补录不得进入本次目录。",
+        "kind": "original",
+        "event_id": "FERRY-8211",
+        "city": "柳埠",
+        "revision": 2,
+        "catalogued_at": "2026-12-02T10:30+08:00"
+      },
+      {
+        "id": "JH1104-A1",
+        "published": "1982-11-04",
+        "edition": "晨刊",
+        "page": 1,
+        "headline": "济河放工形势",
+        "extract": "济河渡口发运调度另见第二页。",
+        "kind": "original",
+        "event_id": "FERRY-8211",
+        "city": "济河",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      }
+    ],
+    "links": [
+      {
+        "source": "LB1103-A1",
+        "target": "LB1106-S1",
+        "type": "corrects",
+        "archived_at": "2026-07-22T11:30+08:00"
+      },
+      {
+        "source": "LB1106-S1",
+        "target": "LB1110-E4",
+        "type": "adds",
+        "archived_at": "2026-07-22T11:30+08:00"
+      },
+      {
+        "source": "LB1104-B3",
+        "target": "LB1199-XX",
+        "type": "adds",
+        "archived_at": "2026-07-22T11:30+08:00"
+      }
+    ]
+  },
+  "empty": {
+    "name": "检索渡口重开之前的一周",
+    "query": "渡口 防汛",
+    "request": {
+      "from_day": "1982-10-20",
+      "through": "1982-10-27",
+      "as_at": "2026-11-29T11:00+08:00",
+      "cities": [
+        "柳城"
+      ],
+      "edition": [
+        "晨刊"
+      ],
+      "event": "FERRY-8211",
+      "include_corrections": false
+    },
+    "city_aliases": {
+      "柳埠": [
+        "柳城",
+        "南柳站"
+      ]
+    },
+    "historical_terms": {
+      "渡口": [
+        "古渡",
+        "津口"
+      ],
+      "防汛": [
+        "护堤",
+        "治水"
+      ]
+    },
+    "archive": [
+      {
+        "id": "LB1103-A1",
+        "published": "1982-11-03",
+        "edition": "晨刊",
+        "page": 1,
+        "headline": "古渡修通，首班轮渡五点开",
+        "extract": "民生版消息：古渡修通后，首班轮渡由东堤出发。沿江护堤路段同时恢复。",
+        "kind": "original",
+        "event_id": "FERRY-8211",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "LB1104-B3",
+        "published": "1982-11-04",
+        "edition": "晨刊",
+        "page": 3,
+        "headline": "镇防汛组开放西码头临时通道",
+        "extract": "新渡口停航期间，西堤通道作为防汛调度辅线。",
+        "kind": "original",
+        "event_id": "FERRY-8211",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "LB1106-S1",
+        "published": "1982-11-06",
+        "edition": "补刊",
+        "page": 1,
+        "headline": "更正三日晨刊轮渡发船位置",
+        "extract": "更正：古渡修通后首班轮渡由西堤出发。旧说东堤有误。",
+        "kind": "correction",
+        "event_id": "FERRY-8211",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "LB1110-E4",
+        "published": "1982-11-10",
+        "edition": "晚刊",
+        "page": 4,
+        "headline": "柳埠西堤设轮渡时刻墙报",
+        "extract": "渡口候船棚开放时间由档案馆记录。",
+        "kind": "addendum",
+        "event_id": "FERRY-8211",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "LB1112-A2",
+        "published": "1982-11-12",
+        "edition": "晨刊",
+        "page": 2,
+        "headline": "芦苇编织社访谈",
+        "extract": "芦编收购站秋季统购已开始。",
+        "kind": "original",
+        "event_id": "HANDCRAFT-1982",
+        "city": "柳埠",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      },
+      {
+        "id": "LB1103-A1",
+        "published": "1982-11-03",
+        "edition": "晨刊",
+        "page": 1,
+        "headline": "尚未入档的补充照片字段",
+        "extract": "将来的补录不得进入本次目录。",
+        "kind": "original",
+        "event_id": "FERRY-8211",
+        "city": "柳埠",
+        "revision": 2,
+        "catalogued_at": "2026-12-02T10:30+08:00"
+      },
+      {
+        "id": "JH1104-A1",
+        "published": "1982-11-04",
+        "edition": "晨刊",
+        "page": 1,
+        "headline": "济河放工形势",
+        "extract": "济河渡口发运调度另见第二页。",
+        "kind": "original",
+        "event_id": "FERRY-8211",
+        "city": "济河",
+        "revision": 1,
+        "catalogued_at": "2026-07-21T10:30+08:00"
+      }
+    ],
+    "links": [
+      {
+        "source": "LB1103-A1",
+        "target": "LB1106-S1",
+        "type": "corrects",
+        "archived_at": "2026-07-22T11:30+08:00"
+      },
+      {
+        "source": "LB1106-S1",
+        "target": "LB1110-E4",
+        "type": "adds",
+        "archived_at": "2026-07-22T11:30+08:00"
+      },
+      {
+        "source": "LB1104-B3",
+        "target": "LB1199-XX",
+        "type": "adds",
+        "archived_at": "2026-07-22T11:30+08:00"
+      }
+    ]
+  }
+}
